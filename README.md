@@ -49,20 +49,26 @@ The application provides an interactive interface where users can adjust feature
 ## 📂 Project Structure
 
 ```bash
-Breast-Cancer-Prediction/
+BREAST-CANCER-PROJECT/
 │
-├── app.py                 # Streamlit Application
-├── main.py                # Model Training Script
+├── app/
+│   └── app.py
 │
 ├── data/
-│   └── data.csv           # Dataset
+│   └── data.csv
 │
-├── model/
-│   ├── model.pkl          # Trained Model
-│   └── scaler.pkl         # Feature Scaler
+├── models/
+│   ├── model.pkl
+│   └── scaler.pkl
 │
-├── requirements.txt
-└── README.md
+├── scripts/
+│   └── train_model.py
+│
+├── .gitignore
+├── pyproject.toml
+├── uv.lock
+├── README.md
+└── requirements.txt
 ```
 
 ---
